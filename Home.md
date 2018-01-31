@@ -1,8 +1,13 @@
 # Setup
+The code uses the jsmn and curl libraries. To build the code these need to be installed/downloaded.
+
+## jsmn
+
 Clone jsmn to home folder:
 
 `git clone https://github.com/zserge/jsmn.git`
 
+## curl
 
 Clone curl to home folder:
 
